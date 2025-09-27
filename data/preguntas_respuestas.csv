@@ -1,0 +1,8 @@
+# models/agro_llm.py
+import os
+
+def load_agro_context():
+    with open("data/agro_knowledge.txt", "r", encoding="utf-8") as f:
+        return f.read()
+
+AGRO_CONTEXT = load_agro_context()
